@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script type="text/javascript" src = "Script.js"></script> -->
+    <style>
+        /* Область для фигуры */
+        #shape-container {
+            width: 200px;
+            height: 200px;
+            border: 1px solid #000;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Фигура */
+        #shape {
+            width: 100px;
+            height: 100px;
+            background-color: gray;
+        }
+
+        /* Панель управления */
+        .controls button {
+            margin: 5px;
+        }
+    </style>
+
+</head>
+<body>
+    <h3>Фигура</h3>
+    <!-- <div id="shape-container">
+        <div id="shape"></div>
+    </div>
+    <div class="controls">
+        <h4>Выбор формы</h4>
+        <button id="circleBtn">Круг</button>
+        <button id="squareBtn">Квадрат</button>
+
+        <h4>Выбор цвета</h4>
+        <button id="redBtn">Красный</button>
+        <button id="greenBtn">Зелёный</button>
+        <button id="blueBtn">Синий</button>
+    </div> -->
+    <div id="shape-container"></div>
+
+    <button id="circleBtn">Круг</button>
+    <button id="squareBtn">Квадрат</button>
+    <button id="clearBtn">Очистить</button>
+
+    <div id="color-buttons"></div>
+
+<script type="text/javascript" src = "Script.js"></script>
+</body>
+</html>
